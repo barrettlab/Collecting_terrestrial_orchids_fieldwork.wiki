@@ -1,6 +1,6 @@
 Welcome to the Collecting_terrestrial_orchids_fieldwork wiki!
 
-# General information for conducting terrestrial orchid)  fieldwork
+# General information for conducting (terrestrial orchid)  fieldwork
 
 ## Main travel
 •	Set multiple alarms. Don’t miss your flight. Show up to PIT 2 hours early, or even earlier for big airports. Factor in time to park, drop rental car off, etc.
