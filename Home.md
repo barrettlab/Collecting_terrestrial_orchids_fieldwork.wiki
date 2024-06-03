@@ -77,6 +77,8 @@ Processing orchid samples: shoot and rhizome.
 
 •	SUPPLIES NEEDED: Sealable ziplocks (~100 sandwich bags, ~100 1-gallon, and ~10-20 2-gallon). The latter can be used for temporary transport. Cheap vodka (for pickling flowers); rubber bands; sharpies (fine and ultra fine); screw cap tubes (5 or 15 ml), strips of parafilm (for sealing pickled flowers); forceps; scissors; pens/pencils; lab tape; flagging tape; plant press; an old toothbrush (for scrubbing roots/rhizomes); Dried silica gel (optional).
 
+## Processing collected plants for shipping
+
 •	In general, you should have enough material for DNA extraction from both shoot and root/rhizome material (at least a few flowers and ~2cm of root/rhizome tissue).
 
 •	The 1-2 most basal flowers from the raceme, in good shape, should be pickled in vodka for morphometrics.
